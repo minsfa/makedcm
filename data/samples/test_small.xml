@@ -1,0 +1,13 @@
+<DicomMetadata>
+  <DicomTag><Tag>(0008,0016)</Tag><Value>1.2.840.10008.5.1.4.1.1.1.1</Value></DicomTag>
+  <DicomTag><Tag>(0008,0018)</Tag><Value>1.2.392.200036.9123.100.121.20240717000123.1</Value></DicomTag>
+  <DicomTag><Tag>(0020,000E)</Tag><Value>1.2.392.200036.9123.100.121.20240717000123</Value></DicomTag>
+  <DicomTag><Tag>(0018,7004)</Tag><Value>SCINTILLATOR</Value></DicomTag>
+  <DicomTag><Tag>(0008,0022)</Tag><Value>20250717</Value></DicomTag>
+  <DicomTag><Tag>(0008,0008)</Tag><Value>ORIGINAL\PRIMARY</Value></DicomTag>
+  <DicomTag><Tag>(0028,0004)</Tag><Value>MONOCHROME2</Value></DicomTag>
+  <DicomTag><Tag>(0018,1152)</Tag><Value>60</Value></DicomTag>
+  <DicomTag><Tag>(0028,0010)</Tag><Value>10</Value></DicomTag>
+  <DicomTag><Tag>(0028,0011)</Tag><Value>10</Value></DicomTag>
+  <DicomTag><Tag>(0028,0100)</Tag><Value>16</Value></DicomTag>
+</DicomMetadata>

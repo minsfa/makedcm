@@ -1,0 +1,54 @@
+# Techvalley DCM Creator 프로젝트 규칙
+
+## 코딩 스타일
+- Python 3.11+ 사용
+- Type hints 필수 (모든 함수 시그니처)
+- Docstring (Google 스타일) 필수
+- PEP 8 준수
+- Black 포맷터 사용
+
+## 네이밍 규칙
+- 클래스: PascalCase (예: XMLParser, PavelValidator)
+- 함수/변수: snake_case (예: parse_xml, validation_errors)
+- 상수: UPPER_SNAKE_CASE (예: MAX_FILE_SIZE)
+- Private: _leading_underscore (예: _internal_method)
+
+## 검증 규칙
+- Pavel 검증 기준 준수 (180_500_N_8F.xml 표준)
+- 모든 검증 오류는 ValidationError 클래스 사용
+- 경고(warning)와 오류(error) 명확히 구분
+- 검증 실패 시 상세한 메시지 제공
+
+## 오류 처리
+- 사용자 친화적인 오류 메시지
+- 오류 발생 시 복구 방법 제시
+- 로깅 레벨 적절히 사용 (DEBUG, INFO, WARNING, ERROR)
+
+## 테스트
+- 모든 public 메서드는 테스트 작성 필수
+- pytest 사용
+- 테스트 커버리지 80% 이상 유지
+- 단위 테스트와 통합 테스트 분리
+
+## 문서화
+- 모든 public API는 docstring 필수
+- 복잡한 로직은 인라인 주석 추가
+- README.md 최신 상태 유지
+
+## DICOM 관련
+- pydicom 라이브러리 사용
+- Transfer Syntax: Explicit VR Little Endian
+- SOP Class UID: 1.2.840.10008.5.1.4.1.1.1.1 (Digital X-Ray)
+- UID 생성 시 pydicom.uid.generate_uid() 사용
+
+## Pavel 검증 체크리스트
+1. Series Instance UID에 .S 없음
+2. Detector Type 대문자 (SCINTILLATOR)
+3. Acquisition Date YYYYMMDD 형식
+4. Image Type ORIGINAL\PRIMARY 형식
+5. Photometric Interpretation MONOCHROME2 (철자 확인)
+6. Rows/Columns 순서 확인
+7. Pixel Spacing mm 단위 (0.035)
+8. Exposure Current 정수
+9. NONE, FALSE 값 제거
+10. XML 닫는 태그 확인

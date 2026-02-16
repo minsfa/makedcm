@@ -1,0 +1,110 @@
+<DicomMetadata>
+  <DicomTag>
+    <Tag>(0008,0016)</Tag><!-- SOP Class UID -->
+    <Value>1.2.840.10008.5.1.4.1.1.1.1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0018)</Tag><!-- SOP Instance UID -->
+    <Value>1.2.392.200036.9123.100.121.20240717000123.1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,1070)</Tag><!-- Operators' Name -->
+    <Value>Kim Jong Suk</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,000D)</Tag><!-- Study Instance UID -->
+    <Value>1.2.392.200036.9123.100.121.20240717000123</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,000E)</Tag><!-- Series Instance UID -->
+    <Value>1.2.392.200036.9123.100.121.20240717000123</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0020,0010)</Tag><!-- Study ID -->
+    <Value>TV-NDT-DR-001</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0010,0010)</Tag><!-- Component Name (Patient's Name) -->
+    <Value>Welding Plate</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0010,0020)</Tag><!-- Component Identifier (Patient ID) -->
+    <Value>UT-12340</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0070)</Tag><!-- Manufacturer -->
+    <Value>TECHVALLEY</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,1090)</Tag><!-- Manufacturer’s Model Name -->
+    <Value>TVX-IL600CT</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1000)</Tag><!-- Device Serial Number -->
+    <Value>IL600CT-240124</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,7004)</Tag><!-- Detector Type -->
+    <Value>SCINTILLATOR</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1164)</Tag><!-- Imager Pixel Spacing mm-->
+    <Value>0.1</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0030)</Tag><!-- Pixel Spacing mm/Pixel -->
+    <Value>0.035</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0A04)</Tag><!-- Pixel Spacing Calibration Description -->
+    <Value>2.5</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0004)</Tag><!-- Photometric Interpretation -->
+    <Value>MONOCHROME2</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0010)</Tag><!-- Rows -->
+    <Value>3720</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0011)</Tag><!-- Columns -->
+    <Value>3740</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0028,0100)</Tag><!-- Bits Allocated -->
+    <Value>16</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0022)</Tag><!-- Acquisition Date YYYYMMDD-->
+    <Value>20250717</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0032)</Tag><!-- Acquisition Time HHMMSS -->
+    <Value>134625</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0008,0008)</Tag><!-- Image Type -->
+    <Value>ORIGINAL\PRIMARY</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,0060)</Tag><!-- KVP kV-->
+    <Value>80.2</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1150)</Tag><!-- Exposure Time mSec -->
+    <Value>2000</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(0018,1152)</Tag><!-- Exposure Current -->
+    <Value>60</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(300A,0214)</Tag><!-- Source Type -->
+    <Value>POINT</Value>
+  </DicomTag>
+  <DicomTag>
+    <Tag>(300A,0226)</Tag><!-- Source Isotope Name -->
+    <Value>Tube(XWT)</Value>
+  </DicomTag>
+</DicomMetadata>
